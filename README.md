@@ -152,5 +152,5 @@ Questions, bugs or ideas: **[mirhanaslan518@gmail.com](mailto:mirhanaslan518@gma
 
 ## Credits
 
-[Ink](https://www.inklestudios.com/ink/) and [Inky](https://github.com/inkle/inky) are by
+[Ink](https://www.inklestudios.com/ink/) and [Inky](https://github.com/inkle/ink) are by
 [inkle](https://www.inklestudios.com/). This project is an independent companion tool.
