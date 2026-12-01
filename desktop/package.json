@@ -1,0 +1,61 @@
+{
+  "name": "ink-story-visualizer-desktop",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Desktop app for Ink Story Visualizer",
+  "author": "Miro",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.inkstoryvisualizer.app",
+    "productName": "Ink Story Visualizer",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "serve.js",
+      "package.json",
+      "build/icon.png"
+    ],
+    "extraResources": [
+      {
+        "from": "../dist",
+        "to": "web"
+      }
+    ],
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Ink-Story-Visualizer-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "Ink-Story-Visualizer-${version}-portable.${ext}"
+    }
+  }
+}

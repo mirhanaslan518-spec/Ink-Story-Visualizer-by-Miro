@@ -1,0 +1,31 @@
+{
+  "name": "ink-story-visualizer",
+  "private": true,
+  "version": "1.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "start": "vite build && vite preview --open",
+    "test": "tsx --test src/parser/parseInk.test.ts src/layout/layoutGraph.test.ts src/variables.test.ts src/layoutStore.test.ts src/live/live.test.ts src/parser/advanced.test.ts src/robustness.test.ts src/export/exportSvg.test.ts src/theme.test.ts desktop/serve.test.js",
+    "parse": "tsx src/parser/cli.ts",
+    "desktop": "npm run build && npm --prefix desktop install && npm --prefix desktop start",
+    "dist:win": "npm run build && npm --prefix desktop install && npm --prefix desktop run dist"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "reactflow": "^11.11.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2"
+  },
+  "description": "A read-only visual map of an Ink story: knots, branches, variables and dialogue.",
+  "author": "Miro"
+}
