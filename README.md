@@ -4,7 +4,12 @@
 drawn as boxes joined by strings, so you can see the whole flow of your story at a glance. It only ever *reads*
 your files. Nothing you write is changed.
 
-docs/gif.gif
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/gif.gif">
+  <img alt="A story drawn as boxes and strings: knots in blue, choices in orange, ends in red" src="docs/gif.gif">
+</picture>
+
+
 
 ## What is this?
 
