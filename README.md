@@ -4,7 +4,7 @@
 drawn as boxes joined by strings, so you can see the whole flow of your story at a glance. It only ever *reads*
 your files. Nothing you write is changed.
 
-https://github.com/user-attachments/assets/697f3e67-d11e-4ed7-9969-eb9ba2a618c6
+![Ink Story Visualizer demo](docs/gif.gif)
 
 ## What is this?
 
