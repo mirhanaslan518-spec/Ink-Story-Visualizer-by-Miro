@@ -4,10 +4,7 @@
 drawn as boxes joined by strings, so you can see the whole flow of your story at a glance. It only ever *reads*
 your files. Nothing you write is changed.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/example-map-dark.png">
-  <img alt="A story drawn as boxes and strings: knots in blue, choices in orange, ends in red" src="docs/example-map.png">
-</picture>
+https://github.com/user-attachments/assets/697f3e67-d11e-4ed7-9969-eb9ba2a618c6
 
 ## What is this?
 
